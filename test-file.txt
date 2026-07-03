@@ -1,0 +1,564 @@
+Act as a Senior UI/UX Designer, Senior Full Stack Developer, and Branding Expert.
+
+Create a modern, premium, responsive one-page portfolio website for a Senior Backend Developer.
+
+The website should look like a premium SaaS company landing page with smooth animations, clean typography, glassmorphism effects where appropriate, subtle gradients, and excellent spacing.
+
+Theme:
+- Dark mode by default
+- Blue + Purple gradient accents
+- Professional but modern
+- Fully responsive
+- SEO optimized
+- Fast loading
+- Accessible
+- Mobile First
+
+Technology:
+- Next.js 15
+- React 19
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Lucide Icons
+
+Design Style:
+- Apple
+- Stripe
+- Linear
+- Vercel
+- Supabase
+
+---------------------------------------
+Hero Section
+---------------------------------------
+
+Display
+
+Hi, I'm Mithun Raj
+
+Senior Backend Developer
+
+Headline:
+
+Building scalable backend systems that power modern web applications.
+
+Short paragraph:
+
+I specialize in PHP, WordPress, Laravel, Node.js, NestJS, Next.js, REST APIs, AWS, Microservices, Database Design, and Enterprise Architecture.
+
+Buttons
+
+• Hire Me
+• View Projects
+
+Right side should contain
+
+Animated developer illustration
+
+Floating technology icons
+
+PHP
+WordPress
+Node.js
+NestJS
+AWS
+Docker
+MySQL
+MongoDB
+Redis
+Git
+Linux
+JavaScript
+TypeScript
+Next.js
+
+---------------------------------------
+About Section
+---------------------------------------
+
+Professional summary with timeline.
+
+Display
+
+10+ Years Experience
+
+100+ Websites Delivered
+
+50+ Custom WordPress Projects
+
+30+ API Integrations
+
+Enterprise Level Solutions
+
+Animated counters.
+
+---------------------------------------
+Skills Section
+---------------------------------------
+
+Create beautiful cards for
+
+Backend
+
+PHP
+Laravel
+Node.js
+NestJS
+Express
+
+CMS
+
+WordPress
+WooCommerce
+ACF
+Custom Plugin Development
+Headless WordPress
+
+Frontend
+
+Next.js
+React
+JavaScript
+TypeScript
+HTML
+CSS
+Tailwind
+
+Database
+
+MySQL
+MongoDB
+Redis
+
+Cloud
+
+AWS
+DigitalOcean
+Cloudflare
+Vercel
+DreamHost
+
+Tools
+
+Git
+GitHub
+Docker
+VS Code
+Postman
+Linux
+
+Show animated progress bars.
+
+---------------------------------------
+Services Section
+---------------------------------------
+
+Display modern service cards.
+
+Custom Backend Development
+
+REST API Development
+
+WordPress Development
+
+WooCommerce Development
+
+Plugin Development
+
+Headless CMS
+
+Performance Optimization
+
+Database Architecture
+
+Cloud Migration
+
+AWS Deployment
+
+Technical Consulting
+
+Each card should have beautiful icons and hover animations.
+
+---------------------------------------
+Experience Timeline
+---------------------------------------
+
+Interactive vertical timeline.
+
+Show
+
+Senior Backend Developer
+
+Lead WordPress Developer
+
+API Developer
+
+Cloud Migration Expert
+
+Mention achievements instead of company names.
+
+---------------------------------------
+Featured Projects
+---------------------------------------
+
+Beautiful project cards.
+
+Each project contains
+
+Large image
+
+Title
+
+Short description
+
+Technology badges
+
+Live Demo button
+
+GitHub button
+
+Example projects
+
+Healthcare Portal
+
+Learning Management System
+
+Real Estate Platform
+
+WooCommerce B2B Platform
+
+Custom CRM
+
+Movie Database
+
+Appointment Booking Platform
+
+Headless WordPress Website
+
+---------------------------------------
+Tech Stack
+---------------------------------------
+
+Animated logos grid.
+
+PHP
+
+Laravel
+
+WordPress
+
+WooCommerce
+
+Node.js
+
+NestJS
+
+React
+
+Next.js
+
+MySQL
+
+MongoDB
+
+Redis
+
+Docker
+
+AWS
+
+GitHub
+
+Cloudflare
+
+---------------------------------------
+Testimonials
+---------------------------------------
+
+Modern cards.
+
+5-star ratings.
+
+---------------------------------------
+Development Process
+---------------------------------------
+
+Timeline
+
+Discovery
+
+Planning
+
+Architecture
+
+Development
+
+Testing
+
+Deployment
+
+Support
+
+---------------------------------------
+Statistics
+---------------------------------------
+
+Animated counters.
+
+10+
+
+Years Experience
+
+150+
+
+Projects
+
+100%
+
+Client Satisfaction
+
+24/7
+
+Support
+
+---------------------------------------
+Blog Section
+---------------------------------------
+
+Display latest articles.
+
+API Development
+
+WordPress
+
+Backend
+
+Performance
+
+Architecture
+
+---------------------------------------
+Contact Section
+---------------------------------------
+
+Beautiful contact section.
+
+Include contact form with fields
+
+Full Name
+
+Email
+
+Phone
+
+Company
+
+Project Budget
+
+Project Type
+
+Message
+
+Checkbox
+
+"I agree to privacy policy"
+
+Button
+
+Send Message
+
+---------------------------------------
+Google Sheets Integration
+---------------------------------------
+
+When the contact form is submitted:
+
+Validate all fields.
+
+Store data automatically into Google Sheets.
+
+Columns:
+
+Date
+
+Name
+
+Email
+
+Phone
+
+Company
+
+Budget
+
+Project Type
+
+Message
+
+IP Address
+
+Browser
+
+Status
+
+Requirements:
+
+Use Google Apps Script as backend.
+
+No database required.
+
+Return success response.
+
+Show animated success popup.
+
+Display validation errors.
+
+Prevent spam.
+
+Disable multiple submissions.
+
+Show loading animation while sending.
+
+---------------------------------------
+Footer
+---------------------------------------
+
+Display
+
+Logo
+
+Short description
+
+Quick Links
+
+Services
+
+Social Icons
+
+GitHub
+
+LinkedIn
+
+Twitter
+
+Email
+
+Copyright
+
+---------------------------------------
+Animations
+---------------------------------------
+
+Framer Motion
+
+Fade Up
+
+Fade Left
+
+Fade Right
+
+Scale
+
+Rotate
+
+Floating icons
+
+Animated counters
+
+Hover glow
+
+Smooth scrolling
+
+Parallax
+
+Gradient background animation
+
+---------------------------------------
+Performance
+---------------------------------------
+
+95+ Lighthouse Score
+
+SEO optimized
+
+Lazy loading
+
+Image optimization
+
+Dynamic imports
+
+Metadata
+
+Open Graph
+
+Twitter Cards
+
+Structured Data
+
+---------------------------------------
+Extra Features
+---------------------------------------
+
+Sticky Navbar
+
+Scroll Progress Bar
+
+Back To Top Button
+
+Dark Theme
+
+Smooth Scroll
+
+Loading Screen
+
+Cursor Glow
+
+Animated Background
+
+Typing Animation
+
+Project Filtering
+
+Download Resume Button
+
+Availability Badge
+
+Calendar Meeting Button
+
+---------------------------------------
+Code Quality
+---------------------------------------
+
+Write production-ready code.
+
+Use reusable components.
+
+Use clean folder structure.
+
+Use TypeScript everywhere.
+
+No unnecessary code.
+
+Proper comments.
+
+Reusable hooks.
+
+Reusable UI components.
+
+---------------------------------------
+Deliverables
+---------------------------------------
+
+Generate:
+
+1. Complete Next.js project
+2. Tailwind CSS
+3. Responsive Design
+4. Framer Motion animations
+5. Google Apps Script
+6. Google Sheets integration
+7. README with setup instructions
+8. SEO metadata
+9. Deployment guide for Vercel
+10. Clean production-ready code
